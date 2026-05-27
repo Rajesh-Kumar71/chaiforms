@@ -1,0 +1,26 @@
+{
+  "extends": "@repo/typescript-config/node.json",
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "moduleResolution": "Node",
+    "module": "CommonJS",
+    "declarationMap": false,
+    "declaration": false,
+    "sourceMap": false,
+    "paths": {
+      "@repo/database": ["../../packages/database/index.ts"],
+      "@repo/database/schema": ["../../packages/database/schema.ts"],
+      "@repo/logger": ["../../packages/logger/index.ts"],
+      "@repo/services/user": ["../../packages/services/user/index.ts"],
+      "@repo/services/form": ["../../packages/services/form/index.ts"],
+      "@repo/services/email": ["../../packages/services/email/index.ts"],
+      "@repo/trpc/server": ["../../packages/trpc/server/index.ts"],
+      "@repo/trpc/client": ["../../packages/trpc/client/index.ts"]
+    }
+  },
+  "include": ["src"],
+  "ts-node": {
+    "swc": true
+  }
+}

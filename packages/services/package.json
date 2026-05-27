@@ -1,0 +1,22 @@
+{
+  "name": "@repo/services",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./user": "./user/index.ts",
+    "./form": "./form/index.ts",
+    "./email": "./email/index.ts"
+  },
+  "dependencies": {
+    "@repo/database": "workspace:*",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "drizzle-orm": "^0.43.1"
+  },
+  "devDependencies": {
+    "@repo/typescript-config": "workspace:*",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.5",
+    "typescript": "5.9.2"
+  }
+}

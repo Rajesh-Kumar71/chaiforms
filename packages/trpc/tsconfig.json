@@ -1,0 +1,13 @@
+{
+  "extends": ["@repo/typescript-config/node.json"],
+  "include": ["server/", "client/"],
+  "compilerOptions": {
+    "paths": {
+      "@repo/database": ["../database/index.ts"],
+      "@repo/database/schema": ["../database/schema.ts"],
+      "@repo/services/user": ["../services/user/index.ts"],
+      "@repo/services/form": ["../services/form/index.ts"],
+      "@repo/services/email": ["../services/email/index.ts"]
+    }
+  }
+}
